@@ -176,6 +176,17 @@ export async function Footer() {
             </a>
           </p>
         </div>
+        <p className="text-center mt-4 text-[10px] text-text-secondary/40">
+          by{' '}
+          <a
+            href="https://clickonversion.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-text-secondary/70 transition-colors"
+          >
+            ClicKonversion
+          </a>
+        </p>
       </div>
     </footer>
   )
